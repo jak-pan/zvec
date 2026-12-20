@@ -1,3 +1,5 @@
+> **Fork notice:** This is `jak-pan`'s fork of [`alibaba/zvec`](https://github.com/alibaba/zvec). `main` carries no fork-only commits; see [`FORK.md`](FORK.md) for patch branches, upstream PR links, and the preserved `Apache-2.0` license.
+
 <p align="right">
   English | <a href="./README_CN.md">中文</a>
 </p>
